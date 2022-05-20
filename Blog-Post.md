@@ -18,7 +18,11 @@ After going through all the specifications the customer mentioned started develo
 
 After we analyzed the requirements we got from our customer we misunderstood or did not understand some of the specifications and to get clarity on that we as a team engaged with the product owner more and got to know that one more feature can be added to our application with the misinterpreted requirement. One example of that would be the recurring transactions feature which is there in the necessary list and we were not able to understand where to integrate this feature in our application, after getting confirmation from the customer we figured it out and now it has become one of the prime features of the app.
 
-As we are done with analyzing and correcting wrong assumptions, we planned our sprints after collecting the user stories.
+As we are done with analyzing and correcting wrong assumptions, we started our journey based on the user stories.
+
+![User stories](https://user-images.githubusercontent.com/105789154/169551161-19282580-11d7-45da-a96a-dc6ad0635d8b.jpg)
+
+
 
 **USE CASE DIAGRAM**
  
