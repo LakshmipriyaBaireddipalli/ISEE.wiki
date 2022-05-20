@@ -22,7 +22,8 @@ As we are done with analyzing and correcting wrong assumptions, we started our j
 
 ![User stories](https://user-images.githubusercontent.com/105789154/169551161-19282580-11d7-45da-a96a-dc6ad0635d8b.jpg)
 
-
+**SYSTEM DESIGN**
+In this section the overview of the application is explained with the help of Use Case Diagrams, Class Diagrams and Activity Diagrams.
 
 **USE CASE DIAGRAM**
  
