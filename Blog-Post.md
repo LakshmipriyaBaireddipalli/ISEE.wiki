@@ -21,6 +21,7 @@ As we are done with analysing and correcting wrong assumptions, we planned our s
 
 **USE CASE DIAGRAM**
  
-![image](https://user-images.githubusercontent.com/105789154/169507405-9dfc8acc-3a91-43ec-ba18-98430e21f874.png)
+![image](https://user-images.githubusercontent.com/105789154/169507728-8aa6cbbe-2119-4e84-b4cc-ae2ccb48db6d.png)
+
 
 
