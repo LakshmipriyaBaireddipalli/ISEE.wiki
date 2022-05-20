@@ -19,7 +19,8 @@ After we analysed the requirements we got from our customer we misunderstood or 
 
 As we are done with analysing and correcting wrong assumptions, we planned our sprints after collecting the user stories.
 
-
+**USE CASE DIAGRAM**
  
+![image](https://user-images.githubusercontent.com/105789154/169507405-9dfc8acc-3a91-43ec-ba18-98430e21f874.png)
 
 
