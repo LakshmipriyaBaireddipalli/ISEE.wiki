@@ -46,8 +46,11 @@ As we go forward to make a complete application we have decided to integrate all
 
 **Work Flow of the Application**
 
-Login Page
-![FinEaseLogin](https://user-images.githubusercontent.com/105789154/169688385-83be88b9-128e-4420-ad53-ea464090447c.PNG)
+Login Page ![FinEaseLogin](https://user-images.githubusercontent.com/105789154/169688385-83be88b9-128e-4420-ad53-ea464090447c.PNG)
+Homescreen ![1](https://user-images.githubusercontent.com/105789154/169688490-637bc5ba-b737-4989-8aa6-21ed3b60446a.png)
+Monthly Budget ![Screenshot_20220522_112732](https://user-images.githubusercontent.com/105789154/169688758-0c491051-31c8-4fcf-a1ac-09820af76d5c.png)
+
+
 
 
 
