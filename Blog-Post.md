@@ -30,6 +30,8 @@ In this section, the overview of the application is explained with the help of U
  
 ![image](https://user-images.githubusercontent.com/105789154/169507728-8aa6cbbe-2119-4e84-b4cc-ae2ccb48db6d.png)
 
+This use case diagram depicts the 
+
 **ACTIVITY DIAGRAM**
 
 ![Activity Diagram](https://user-images.githubusercontent.com/105789154/169642894-429ed4ac-bedd-4c56-bb65-2c7ce1875cdb.jpg)
