@@ -43,10 +43,9 @@ This use case diagram depicts the possible high-level interactions of the user w
 
 ![](https://github.com/LakshmipriyaBaireddipalli/ISEE/blob/main/Class%20Diagram.svg)
 
-The explanations of the class diagram attached above are given in the below attached document.
+The explanations of the class diagram attached above are given in the below-attached image.
 
-![](https://github.com/LakshmipriyaBaireddipalli/ISEE/blob/main/finease.docx)
-
+![combine_images (4)](https://user-images.githubusercontent.com/105789154/169787027-32199829-4785-4496-972e-ee98dd44f12c.jpg)
  
 **ACTIVITY DIAGRAM**
 
