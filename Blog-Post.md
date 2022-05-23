@@ -19,14 +19,11 @@ The features that we implemented for basic prototype phase are:
 * Adding Expense: User is able to record their expenses and categorize them into different categories available like food, entertainment, travel, education, etc.User is given the provision to add customized notes as per their entries and they can also add the mode of payment and date.Here the user has the provision to edit/delete their entries.
 * Filters: Users can view all the entries added by them on this page and they can filter out values based on mode of payment,category,month,amount.
 
-
-The features that customers needed to be added to the application from the essentials category were different categories to add expenses like food, entertainment etc and adding the date of spending, adding notes to those expenses and mode of payment, and also the filters to search, update and delete the entries he has made.
-
-After going through all the specifications the customer mentioned started developing our application even though we had many wrong assumptions and less clarity at the start we found a way to make more requirements from those wrongly guessed assumptions after meeting up with the customer, and intra-team discussions.
+After going through all the specifications the customer has mentioned we started developing our application. Even though we had many wrong assumptions and less clarity at the start we found a way to make more requirements from those wrongly guessed assumptions after meeting up with the customer, and intra-team discussions.
 
 **WRONG ASSUMPTIONS**
 
-After we analyzed the requirements we got from our customer we misunderstood or did not understand some of the specifications and to get clarity on that we as a team engaged with the product owner more and got to know that one more feature can be added to our application with the misinterpreted requirement. One example of that would be the recurring transactions feature which is there in the necessary list and we were not able to understand where to integrate this feature in our application, after getting confirmation from the customer we figured it out and now it has become one of the prime features of the app.
+After we analyzed the requirements we got from our customer we misunderstood or did not understand some of the specifications and to get clarity on that we as a team engaged with the customer and got to know that one more feature can be added to our application. One example of that would be the recurring transactions feature which is there in the necessary list and we were not able to understand where to integrate this feature in our application, after getting confirmation from the customer we figured it out and now it has become one of the prime features of the app.
 
 As we are done with analyzing and correcting wrong assumptions, we started our journey based on the user stories.
 
