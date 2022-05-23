@@ -41,7 +41,7 @@ This use case diagram depicts the possible high-level interactions of the user w
 
 **CLASS DIAGRAM**
 
-![Class Diagram](https://user-images.githubusercontent.com/105789154/169692818-832e51af-3ac9-4ede-8d76-a010631558d0.jpg)
+![](https://github.com/LakshmipriyaBaireddipalli/ISEE/blob/main/Class%20Diagram.svg)
 
  
 **ACTIVITY DIAGRAM**
