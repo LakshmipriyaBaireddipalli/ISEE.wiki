@@ -41,7 +41,8 @@ This use case diagram depicts the possible high-level interactions of the user w
 
 The activity diagram depicts the behavior of the system. This diagram explains the flow and working of the application. On the login page, the user has to enter the login credentials if he/she is already a user or if they need to register by providing the required details. If a user who is already a  member tries to log in, the details which are stored in the Firebase(Real-time database) which we are using for the app, will be retrieved and login will be made successfully. If not a user they can signup by providing the details, which will be added to Firebase. After successful login, on the main activity page, the user will be able to perform three tasks.
 
-If the user navigates to "Monthly Budget" he/she can create a budget plan by choosing the preset categories and entering the amount with respect to that selected category and later can update or delete an entry that will change the whole budget plan. In the "Add Spending" field the user can add the expenses by providing details like mode of payment, item, and date of spending and entering a note related to that expense if necessary, which can be updated or deleted if needed.
+If the user navigates to "Monthly Budget" he/she can create a budget plan by choosing the preset categories and entering the amount with respect to that selected category and later can update or delete an entry that will change the whole budget plan.
+In the "Add Spending" field the user can add the expenses by providing details like mode of payment, item, and date of spending and entering a note related to that expense if necessary, which can be updated or deleted if needed.
 
 In the "View Expense" functionality the user can filter the expenses added based on different search categories like mode of payment, category, month, and amount.
 
@@ -49,9 +50,7 @@ As we go forward to make a complete application we have decided to integrate all
 
 **Work Flow of the Application**
 
-Login Page ![FinEaseLogin](https://user-images.githubusercontent.com/105789154/169688385-83be88b9-128e-4420-ad53-ea464090447c.PNG)
-Homescreen ![1](https://user-images.githubusercontent.com/105789154/169688490-637bc5ba-b737-4989-8aa6-21ed3b60446a.png)
-Monthly Budget ![Screenshot_20220522_112732](https://user-images.githubusercontent.com/105789154/169688758-0c491051-31c8-4fcf-a1ac-09820af76d5c.png)
+![combine_images](https://user-images.githubusercontent.com/105789154/169740906-f0511e8a-afec-48ad-a593-b06740d61841.jpg)
 
 
 
