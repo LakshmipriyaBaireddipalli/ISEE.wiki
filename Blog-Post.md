@@ -10,7 +10,17 @@ The main requirement of our customer is to track money by keeping a note of his 
 
 **REQUIREMENT ANALYSIS**
 
-After getting in touch with the customer we clearly understood that the essential requirements would be the sine qua non for the application building and we as a team decided to integrate all these essentials into our application in the first stage and the necessary and nice to have features makes the application more dynamic and flexible. We gave it a thought and decided to add these features to the application in the later stages to make the customer happier. The features that customers needed to be added to the application from the essentials category were different categories to add expenses like food, entertainment etc and adding the date of spending, adding notes to those expenses and mode of payment, and also the filters to search, update and delete the entries he has made.
+After getting in touch with the customer we clearly understood that the essential requirements would be the sine qua non for the application building and we as a team decided to integrate all these essentials into our application in the first stage and the necessary and nice to have features makes the application more dynamic and flexible. We gave it a thought and decided to add these features to the application in the later stages to make the customer happier.
+
+The features that we implemented for basic prototype phase are:  
+
+* Login Module
+* Budget Planning: The user is able to set a monthly budget on different categories like food, entertainment, travel, education, etc.Here the user has the provision to edit/delete their entries.
+* Adding Expense: User is able to record their expenses and categorize them into different categories available like food, entertainment, travel, education, etc.User is given the provision to add customized notes as per their entries and they can also add the mode of payment and date.Here the user has the provision to edit/delete their entries.
+* Filters: Users can view all the entries added by them on this page and they can filter out values based on mode of payment,category,month,amount.
+
+
+The features that customers needed to be added to the application from the essentials category were different categories to add expenses like food, entertainment etc and adding the date of spending, adding notes to those expenses and mode of payment, and also the filters to search, update and delete the entries he has made.
 
 After going through all the specifications the customer mentioned started developing our application even though we had many wrong assumptions and less clarity at the start we found a way to make more requirements from those wrongly guessed assumptions after meeting up with the customer, and intra-team discussions.
 
