@@ -60,9 +60,13 @@ In the "View Expense" functionality the user can filter the expenses added based
 
 As we go forward to make a complete application we have decided to integrate all the requirements provided by the customer.
 
-**WORK FLOW OF THE APPLICATION**
+**WORKFLOW OF THE APPLICATION**
 
 ![combine_images](https://user-images.githubusercontent.com/105789154/169740906-f0511e8a-afec-48ad-a593-b06740d61841.jpg)
+
+This is the blog post created by our team FinEase for a basic prototype presentation.
+
+Thank you for reading our blog post.
 
 
 
