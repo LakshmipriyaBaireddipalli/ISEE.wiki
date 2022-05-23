@@ -45,7 +45,7 @@ This use case diagram depicts the possible high-level interactions of the user w
 
 The explanations of the class diagram attached above are given in the below-attached image.
 
-![combine_images (4)](https://user-images.githubusercontent.com/105789154/169787027-32199829-4785-4496-972e-ee98dd44f12c.jpg)
+![combine_images (5)](https://user-images.githubusercontent.com/105789154/169787617-2c052b73-6f76-41ba-93f3-8d0cd8b058e9.jpg)
  
 **ACTIVITY DIAGRAM**
 
