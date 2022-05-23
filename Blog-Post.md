@@ -31,7 +31,9 @@ In this section, the overview of the application is explained with the help of U
 ![Use Case DIagram](https://user-images.githubusercontent.com/105789154/169682005-b7c80605-d1c6-4203-801c-e91c6da3cf15.jpg)
 
 This use case diagram depicts the possible high-level interactions of the user with the system with which the stakeholders can clearly understand how the system is designed. On the "Login Page" user can log in or signup if he/she is already a user or new user respectively. The "My Budget" user can add a budget by selecting a category of spending and entering an amount. In the "Add spending" field user will be able to create an expense entry by selecting a category, mode of payment, and the date and adding the amount and a note regarding that spending. In the "View Expense" field the user can view all the expenses he/she added depending on the criteria they want.
+
 **CLASS DIAGRAM**
+
 ![Class Diagram](https://user-images.githubusercontent.com/105789154/169692818-832e51af-3ac9-4ede-8d76-a010631558d0.jpg)
 
  
