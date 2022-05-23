@@ -48,7 +48,7 @@ In the "View Expense" functionality the user can filter the expenses added based
 
 As we go forward to make a complete application we have decided to integrate all the requirements provided by the customer.
 
-**Work Flow of the Application**
+**WORK FLOW OF THE APPLICATION**
 
 ![combine_images](https://user-images.githubusercontent.com/105789154/169740906-f0511e8a-afec-48ad-a593-b06740d61841.jpg)
 
